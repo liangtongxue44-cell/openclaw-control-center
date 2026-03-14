@@ -5941,50 +5941,49 @@ async function renderHtml(
 <html>
 <head>
   <meta charset="utf-8" />
-  <title>OpenClaw Control Center</title>
+  <title>OpenClaw Control Center - Elijah's Dashboard</title>
   <style>
     :root {
-      --bg: #eef2f6;
+      /* MarbleX Theme - High Contrast Gaming Style */
+      --bg: #ffffff;
       --panel: #ffffff;
-      --panel-soft: #fbfbfd;
-      --surface-1: rgba(255, 255, 255, 0.98);
-      --surface-2: rgba(252, 253, 255, 0.94);
-      --surface-3: rgba(246, 249, 253, 0.92);
-      --glass-1: rgba(255, 255, 255, 0.78);
-      --glass-2: rgba(248, 250, 255, 0.74);
-      --border: rgba(17, 24, 39, 0.09);
-      --border-soft: rgba(17, 24, 39, 0.06);
-      --border-strong: rgba(17, 24, 39, 0.14);
-      --text: #1d1d1f;
-      --muted: #6e6e73;
-      --ok: #248a3d;
-      --warn: #b57f10;
-      --over: #d23f31;
-      --todo: #6e6e73;
-      --progress: #0071e3;
-      --blocked: #b05c12;
-      --done: #248a3d;
-      --focus: #0071e3;
-      --apple-glass-blur: 22px;
-      --shadow-soft: 0 8px 24px rgba(15, 23, 42, 0.06);
-      --shadow-hard: 0 22px 56px rgba(15, 23, 42, 0.1);
-      --shadow-float: 0 18px 44px rgba(15, 23, 42, 0.09);
-      --shadow-press: 0 10px 24px rgba(15, 23, 42, 0.08);
-      --card-fill:
-        linear-gradient(180deg, rgba(255, 255, 255, 0.99), rgba(250, 251, 253, 0.975) 56%, rgba(244, 247, 251, 0.95)),
-        radial-gradient(circle at 100% 0%, rgba(210, 223, 242, 0.18), transparent 54%);
-      --card-fill-soft:
-        linear-gradient(180deg, rgba(255, 255, 255, 0.975), rgba(248, 250, 253, 0.955) 58%, rgba(242, 246, 250, 0.93)),
-        radial-gradient(circle at 100% 0%, rgba(219, 228, 242, 0.12), transparent 52%);
-      --card-border: rgba(15, 23, 42, 0.07);
-      --card-border-strong: rgba(15, 23, 42, 0.11);
-      --card-shadow-soft: 0 14px 30px rgba(15, 23, 42, 0.05), 0 2px 8px rgba(15, 23, 42, 0.03);
-      --card-shadow: 0 20px 42px rgba(15, 23, 42, 0.065), 0 3px 10px rgba(15, 23, 42, 0.035);
-      --card-shadow-hover: 0 28px 52px rgba(15, 23, 42, 0.085), 0 4px 14px rgba(15, 23, 42, 0.04);
-      --ring-soft: 0 0 0 4px rgba(0, 113, 227, 0.1);
-      --radius-lg: 26px;
-      --radius-md: 18px;
-      --radius-sm: 12px;
+      --panel-soft: #f5f5f5;
+      --surface-1: #ffffff;
+      --surface-2: #f9f9f9;
+      --surface-3: #f0f0f0;
+      --glass-1: rgba(255, 255, 255, 0.95);
+      --glass-2: rgba(255, 255, 255, 0.90);
+      --border: #000000;
+      --border-soft: #333333;
+      --border-strong: #000000;
+      --text: #000000;
+      --muted: #666666;
+      --ok: #00ff00;
+      --warn: #ffcc00;
+      --over: #ff0000;
+      --todo: #999999;
+      --progress: #00ff00;
+      --blocked: #ff6600;
+      --done: #00ff00;
+      --focus: #00ff00;
+      --accent: #00ff00;
+      --marblex-green: #00ff00;
+      --apple-glass-blur: 0px;
+      --shadow-soft: 0 4px 12px rgba(0, 0, 0, 0.08);
+      --shadow-hard: 0 8px 24px rgba(0, 0, 0, 0.12);
+      --shadow-float: 0 12px 32px rgba(0, 0, 0, 0.1);
+      --shadow-press: 0 2px 8px rgba(0, 0, 0, 0.08);
+      --card-fill: #ffffff;
+      --card-fill-soft: #f9f9f9;
+      --card-border: #000000;
+      --card-border-strong: #000000;
+      --card-shadow-soft: 0 4px 12px rgba(0, 0, 0, 0.08);
+      --card-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+      --card-shadow-hover: 0 12px 32px rgba(0, 0, 0, 0.16);
+      --ring-soft: 0 0 0 4px rgba(0, 255, 0, 0.3);
+      --radius-lg: 12px;
+      --radius-md: 8px;
+      --radius-sm: 4px;
       --font-large-title: 40px;
       --font-title-1: 28px;
       --font-title-2: 22px;
@@ -6003,10 +6002,7 @@ async function renderHtml(
       line-height: 1.58;
       margin: 0;
       min-height: 100vh;
-      background:
-        radial-gradient(circle at 8% -10%, rgba(164, 192, 230, 0.22), transparent 34%),
-        radial-gradient(circle at 96% 0%, rgba(218, 226, 240, 0.18), transparent 32%),
-        linear-gradient(180deg, #f3f5f8 0%, #e9edf3 46%, #e5eaf0 100%);
+      background: #ffffff;
       position: relative;
       text-rendering: optimizeLegibility;
       -webkit-font-smoothing: antialiased;
@@ -6060,13 +6056,11 @@ async function renderHtml(
       display: none;
     }
     .sidebar {
-      border: 1px solid rgba(255, 255, 255, 0.84);
-      background:
-        linear-gradient(180deg, var(--glass-1), var(--glass-2)),
-        radial-gradient(circle at 100% 0%, rgba(214, 228, 255, 0.2), transparent 48%);
+      border: 2px solid var(--border);
       border-radius: var(--radius-lg);
       padding: 18px;
-      box-shadow: 0 24px 48px rgba(15, 23, 42, 0.1);
+      background: var(--panel);
+      box-shadow: var(--shadow-hard);
       backdrop-filter: blur(var(--apple-glass-blur));
       -webkit-backdrop-filter: blur(var(--apple-glass-blur));
       animation: panel-in 320ms ease both;
@@ -6074,26 +6068,24 @@ async function renderHtml(
     .brand {
       position: relative;
       overflow: hidden;
-      border: 1px solid rgba(15, 23, 42, 0.05);
+      border: 2px solid var(--border);
       border-radius: var(--radius-md);
       padding: 16px;
-      background:
-        linear-gradient(135deg, rgba(232, 239, 255, 0.66), rgba(255, 255, 255, 0.92)),
-        radial-gradient(circle at 82% 14%, rgba(255, 255, 255, 0.8), transparent 56%);
-      box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.72);
+      background: var(--panel);
+      box-shadow: inset 0 0 0 2px var(--border);
     }
     .brand-kicker {
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      border: 1px solid rgba(0, 113, 227, 0.26);
+      border: 2px solid var(--border);
       border-radius: 999px;
       padding: 3px 9px;
       font-size: 10px;
       font-weight: 700;
       letter-spacing: 0.08em;
-      color: #0060c5;
-      background: rgba(255, 255, 255, 0.84);
+      color: var(--text);
+      background: var(--marblex-green);
       text-transform: uppercase;
     }
     .brand h1 { font-size: 23px; font-weight: 760; margin-top: 9px; }
@@ -6103,42 +6095,37 @@ async function renderHtml(
     .nav-links { margin-top: 14px; display: grid; gap: 9px; }
     .nav-link {
       display: block;
-      border: 1px solid rgba(17, 24, 39, 0.06);
-      border-radius: 16px;
+      border: 2px solid var(--border);
+      border-radius: var(--radius-md);
       text-decoration: none;
       color: var(--text);
-      background: linear-gradient(180deg, rgba(255, 255, 255, 0.74), rgba(251, 253, 255, 0.78));
+      background: var(--panel);
       padding: 12px 13px;
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.76);
+      box-shadow: var(--shadow-soft);
       transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease, background 180ms ease;
     }
     .nav-link:hover {
-      transform: translateY(-1px);
-      box-shadow: 0 14px 30px rgba(15, 23, 42, 0.08);
-      border-color: rgba(17, 24, 39, 0.1);
-      background: linear-gradient(180deg, rgba(255, 255, 255, 0.94), rgba(251, 253, 255, 0.98));
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-hard);
+      border-color: var(--marblex-green);
+      background: var(--panel-soft);
     }
-    .nav-link span { display: block; font-size: 15px; font-weight: 640; color: #1d1d1f; }
+    .nav-link span { display: block; font-size: 15px; font-weight: 640; color: var(--text); }
     .nav-link small { display: block; font-size: 12px; color: var(--muted); margin-top: 4px; line-height: 1.45; }
     .nav-link.active {
-      border-color: rgba(0, 113, 227, 0.2);
-      background:
-        linear-gradient(180deg, rgba(234, 244, 255, 0.92), rgba(249, 252, 255, 0.98)),
-        radial-gradient(circle at 0% 0%, rgba(0, 113, 227, 0.08), transparent 38%);
-      box-shadow:
-        inset 0 0 0 1px rgba(255, 255, 255, 0.82),
-        0 10px 24px rgba(0, 113, 227, 0.08);
+      border-color: var(--marblex-green);
+      background: var(--marblex-green);
+      box-shadow: var(--shadow-hard);
     }
+    .nav-link.active span { color: var(--text); }
     .panel {
-      border: 1px solid var(--border);
+      border: 2px solid var(--border);
       border-radius: var(--radius-lg);
       padding: 24px;
-      background:
-        linear-gradient(180deg, rgba(251, 253, 255, 0.88), rgba(244, 247, 251, 0.8)),
-        radial-gradient(circle at 100% 0%, rgba(214, 225, 243, 0.14), transparent 46%);
-      box-shadow: 0 28px 60px rgba(15, 23, 42, 0.09);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
+      background: var(--panel);
+      box-shadow: var(--shadow-hard);
+      backdrop-filter: blur(var(--apple-glass-blur));
+      -webkit-backdrop-filter: blur(var(--apple-glass-blur));
       animation: panel-in 350ms ease both;
     }
     .section-title { font-size: var(--font-large-title); font-weight: 760; letter-spacing: -0.03em; line-height: 1.05; }
